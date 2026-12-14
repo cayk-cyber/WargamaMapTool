@@ -12,7 +12,8 @@ A modular hex map editor for hex-and-counter wargames. Build custom hex maps wit
 - **Hexside Layer** — Edge decorations with Catmull-Rom splines, control points, outline, auto-connect, and random waviness
 - **Path Layers** — Center-to-center paths and freeform freehand paths with foreground/background strokes, dashed/dotted line types, texture support, and control point editing
 - **Border Layer** — Hex edge borders with solid, dotted, or lined styles and offset control
-- **Sketch Layer** — Vector shapes (line, rectangle, polygon, ellipse, freehand) with fill, stroke, rotation, drop shadow, and optional draw-over-grid
+- **Polygon Layer** — Vector shapes (line, rectangle, polygon, ellipse, freehand) with fill, stroke, rotation, drop shadow, and optional draw-over-grid
+- **Shape Layer** — Mouse shapes
 - **Draw Layer** — Freeform brush painting with multiple channels, color/texture modes, custom PNG brush stamps, eraser, and layer-level outline & shadow effects
 - **Export** — PNG (configurable DPI), PDF (vector), and `.hexmap` project files
 
